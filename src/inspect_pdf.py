@@ -12,7 +12,7 @@ from pathlib import Path
 import pymupdf
 #print(pymupdf.__version__)
 
-pypdf=pymupdf.open("C://Users/sridh/Documents/phd/LegalDocAI/data/raw/LegalDocAI_sample_mock_order.pdf")
+pypdf=pymupdf.open("path to your document/LegalDocAI/data/raw/LegalDocAI_sample_mock_order.pdf")
 
 pages=pypdf.page_count
 print("page count",pages)
