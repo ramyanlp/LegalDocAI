@@ -141,4 +141,5 @@ Prototype implementation with PDF processing, two OCR engines, preliminary OCR e
 
 Application Screenshot
 
-![LegalDocAI Application](screenshots/screenshot1.jpeg,screenshots/screenshot2.jpeg)
+![LegalDocAI](screenshots/screenshot1.jpg)
+![LegalDocAI](screenshots/screenshot2.jpg)
