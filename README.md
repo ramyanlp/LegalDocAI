@@ -138,3 +138,7 @@ This prototype is intended for document processing research and is not a substit
 12. Project Status
 
 Prototype implementation with PDF processing, two OCR engines, preliminary OCR evaluation, rule-based legal metadata extraction and a Streamlit interface.
+
+Application Screenshot
+
+![LegalDocAI Application](screenshots/screenshot1.jpeg,screenshots/screenshot2.jpeg)
