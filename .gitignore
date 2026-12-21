@@ -1,0 +1,17 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# Temporary files
+*.tmp
+*.log
+
+# Avoid uploading confidential documents
+data/raw/*
+data/processed/*
+data/ground_truth/*

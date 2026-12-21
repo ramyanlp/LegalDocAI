@@ -1,0 +1,5 @@
+Page,Engine,CER (%),WER (%)
+page_001,Tesseract,0.42,0.61
+page_001,PaddleOCR,0.31,1.83
+page_002,Tesseract,2.65,5.56
+page_002,PaddleOCR,0.13,1.59

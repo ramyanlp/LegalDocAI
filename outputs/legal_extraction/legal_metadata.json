@@ -1,0 +1,22 @@
+{
+    "court_name": "IN THE COURT OF THE CIVIL JUDGE (SIMULATED)",
+    "court_location": "AT SAMPLE CITY",
+    "case_number": "O.S. (TRAINING) NO. 014 OF 2025",
+    "plaintiff": "A.B.\n. Plaintiff",
+    "defendant": "C.D.\n... Defendant",
+    "order_date": "Pronounced in open Court on 12 December 2025",
+    "directions": [
+        {
+            "direction": "File the pending document",
+            "deadline": "7 days"
+        },
+        {
+            "direction": "Serve a copy on the other side",
+            "deadline": "Same day"
+        },
+        {
+            "direction": "List the matter for compliance",
+            "deadline": "20 Jan 2026"
+        }
+    ]
+}
