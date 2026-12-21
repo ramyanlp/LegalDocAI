@@ -1,0 +1,6 @@
+pymupdf
+pillow
+pytesseract
+paddlepaddle==3.2.0
+paddleocr
+streamlit
