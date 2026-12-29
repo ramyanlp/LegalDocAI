@@ -23,9 +23,15 @@ st.write(
 
 @st.cache_resource
 def load_ocr():
+    #return PaddleOCR(
+    #    lang="en",
+    #    use_textline_orientation=True
+    #)
     return PaddleOCR(
-        lang="en",
-        use_textline_orientation=True
+    lang="en",
+    use_doc_orientation_classify=False,
+    use_doc_unwarping=False,
+    use_textline_orientation=False
     )
 
 def find_ocr_data(obj):
