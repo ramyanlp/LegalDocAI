@@ -143,9 +143,9 @@ if uploaded_file:
                         image_path = Path(temp.name)
 
                     pix.save(str(image_path))
-                    st.write("PaddleOCR version:", __import__("paddleocr").__version__)
-                    st.write("Has predict:", hasattr(ocr, "predict"))
-                    st.write("Has ocr:", hasattr(ocr, "ocr"))
+                    #st.write("PaddleOCR version:", __import__("paddleocr").__version__)
+                    #st.write("Has predict:", hasattr(ocr, "predict"))
+                    #st.write("Has ocr:", hasattr(ocr, "ocr"))
                     results = ocr.predict(str(image_path))
 
                     text_parts = []
