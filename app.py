@@ -1,12 +1,13 @@
-
-import streamlit as st
-import pymupdf
 import tempfile
 import json
 import re
 from pathlib import Path
-from paddleocr import PaddleOCR
+import os
+os.environ["PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK"] = "True"
 
+import streamlit as st
+import pymupdf
+from paddleocr import PaddleOCR
 st.set_page_config(
     page_title="LegalDocAI",
     page_icon="⚖️",
